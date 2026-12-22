@@ -24,7 +24,7 @@ public class ArrayUtility
         Random r = new Random();
         int i;
         for(i = 0; i < size; i++){
-            A[i] = r.nextInt(10, 100);
+            A[i] = r.nextInt(10, 1000);
         }
         return A;
     }
